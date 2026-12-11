@@ -1,0 +1,20 @@
+{
+  "name": "colorspacious",
+  "package": "colorspacious",
+  "version": "1.0.0",
+  "title": "مكتبة colorspacious للغة APL",
+  "description": "مكتبة colorspacious للغة APL. كلمات عربية للغة APL تلف حزمة colorspacious.",
+  "entry": "colorspacious_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "colorspacious"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "colorspacious"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-colorspacious"
+}
