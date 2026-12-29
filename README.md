@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة colorspacious للغة APL
 
 مكتبة colorspacious للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colorspacious`.
